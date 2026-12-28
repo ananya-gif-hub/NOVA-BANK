@@ -259,7 +259,7 @@ elif page == "Insights":
     if b.hide:
         st.info("Charts hidden while amount privacy is enabled.")
     else:
-        st.bar_chart({"Month":["Jun","Jul","Aug","Sep","Oct","Nov"], "Sample spending (₹)":[21000,17500,28600,24300,34400,26300]}, x="Month", y="Sample spending (₹)", color="#655CF5")
+        st.bar_chart({"Month":["06 Jun","07 Jul","08 Aug","09 Sep","10 Oct","11 Nov"], "Sample spending (₹)":[21000,17500,28600,24300,34400,26300]}, x="Month", y="Sample spending (₹)", color="#655CF5")
         st.subheader("Current demo transaction outflows")
         st.caption("Includes transfers, goal funding and bill payments; this is not a real spending report.")
         totals = b.outflows()
