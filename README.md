@@ -2,6 +2,17 @@
 
 NOVA BANK is a Python Tkinter desktop GUI built for an SRM 3rd-semester APP project. It simulates digital banking with virtual debit and credit card controls, AutoPay, transfers, searchable transaction history, savings goals, and spending charts.
 
+## Two versions of NOVA BANK
+
+NOVA BANK is available in two versions of the same educational banking simulation:
+
+| Version | Technology | How to access |
+| --- | --- | --- |
+| **PC desktop application** | Python + Tkinter | Run `Banking_Management_GUI.py` on a computer with Python and Tkinter. This is the original semester project. |
+| **Web browser application** | Python + Streamlit | Open the hosted interactive demo in a browser without installing Python. This is the adapted portfolio version, with separate web interface and simulation code. |
+
+Both versions share the core banking simulation concept and features, but have different interfaces and implementation code. The original desktop source remains unchanged. The browser adaptation was prepared with AI-assisted development for public demonstration.
+
 ## Live web demo
 
 Deployment pending. The link will be added after the public app has been verified.
