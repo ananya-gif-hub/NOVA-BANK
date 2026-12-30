@@ -15,22 +15,20 @@ NOVA BANK is available in two versions of the same educational banking simulatio
 
 [Open the live NOVA BANK web demo](https://ananya-nova-bank.streamlit.app/)
 
-**Simulation only.** No real financial services, payment processors, bank accounts, card networks, or money movement. Use fictional information only.
-
 ## Features and working
 
 | Section | What it demonstrates |
 | --- | --- |
 | Dashboard | Sample balance, credit bill, goal savings, cards and recent activity |
 | My Cards | Virtual debit/credit card preferences, spending limits and simulated credit bill payments |
-| Payments | Transfer to fixed fictional beneficiaries, simulated deposits and withdrawals |
-| AutoPay | Create, pause, activate, remove and manually pay fictional recurring bills |
+| Payments | Transfer to fixed beneficiaries, simulated deposits and withdrawals |
+| AutoPay | Create, pause, activate, remove and manually pay recurring bills |
 | Transactions | Search and filter the in-memory transaction ledger |
 | Savings Goals | Move available demo funds into predefined goals and track completion |
 | Insights | Illustrative six-month chart and live breakdown of current demo transaction outflows |
-| Settings | Fictional account profile, amount masking and sample notification preference |
+| Settings | account profile, amount masking and sample notification preference |
 
-The web app uses Streamlit session state to hold an independent Bank object for each session. The Python model stores money as integer paise and validates amounts, available balance, credit dues and remaining goal capacity before changing balances. Successful operations append ledger entries; the interface then rerenders from the updated state. The reset button restores the starting dataset. No database, financial credentials or external API is used. Data is not intentionally persisted.
+The web app uses Streamlit session state to hold an independent Bank object for each session. The Python model stores money as integer paise and validates amounts, available balance, credit dues and remaining goal capacity before changing balances. Successful operations append ledger entries; the interface then rerenders from the updated state. The reset button restores the starting dataset. No database, financial credentials or external API is used.
 
 ## Deployment changes
 
@@ -74,7 +72,7 @@ Use Python with Tkinter installed and a graphical desktop environment:
 python Banking_Management_GUI.py
 ```
 
-The original GUI login is `demo` / `demo123` for the fictional session. The original source is retained; the desktop GUI has not been independently rerun as part of the web adaptation.
+The original GUI login is `demo` / `demo123` for the session. The original source is retained; the desktop GUI has not been independently rerun as part of the web adaptation.
 
 ## Deploy
 
